@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whispr - Your Campus, Your Voice</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    
+    <header class="topbar">
+
+        <a href="#" class="brand">
+            <span class="brand-mark">W.</span>
+            <span>Whispr</span>
+        </a>
+
+        <p class="tagline">
+            Your campus. Your voice. Your identity stays private.
+        </p>
+
+        <div class="searchbox">
+            <input type="search" id="searchInput"
+            placeholder="Search campus whispers...">
+        </div>
+
+        <button class="avatar">S</button>
+
+    </header>
+
+    <div class="app-shell">
+
+        <aside class="left-rail">
+
+            <nav class="main-nav">
+
+                <button class="nav-item active">Home</button>
+
+                <button class="nav-item">Explore</button>
+
+                <button class="nav-item">Saved</button>
+
+            </nav>
+
+            <h3 class="side-label">YOUR CAMPUS</h3>
+
+            <div class="category-list">
+
+                <button class="category active">All Whispers</button>
+
+                <button class="category">Academics</button>
+
+                <button class="category">Hostel Life</button>
+
+                <button class="category">Campus Life</button>
+
+                <button class="category">Food Spots</button>
+
+                <button class="category">Confessions</button>
+
+            </div>
+
+            <div class="campus-card">
+
+                <img
+                src="https://www.iitism.ac.in/storage/files/banner1-1200x630.jpg?token=acfc868ef15b866c31590c2a2c462ed2"
+                alt="IIT ISM Dhanbad Campus">
+
+                <div class="campus-card-body">
+
+                    <h3>IIT (ISM) Dhanbad</h3>
+
+                    <p>One campus. A thousand stories.</p>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <main class="feed-column">
+
+            <section class="welcome-row">
+
+                <p class="eyebrow">THE CAMPUS BACKCHANNEL</p>
+
+                <h1>What's the <em>Whisper?</em></h1>
+
+                <p class="welcome-copy">
+                    The little things happening around campus,
+                    all in one place.
+                </p>
+
+            </section>
+
+            <section class="composer">
+
+                <h2>Drop a Whisper</h2>
+
+                <p>Your name won't appear on your post.</p>
+
+                <textarea
+                id="postText"
+                maxlength="280"
+                placeholder="Something on your mind?">
+                </textarea>
+
+                <div class="composer-bottom">
+
+                    <select id="postCategory">
+
+                        <option>General</option>
+                        <option>Academics</option>
+                        <option>Hostel</option>
+                        <option>Campus Life</option>
+                        <option>Food</option>
+                        <option>Confessions</option>
+
+                    </select>
+
+                    <button id="postButton">
+                        Post Anonymously
+                    </button>
+
+                </div>
+
+            </section>
+
+            <section class="pulse-panel">
+
+                <h2>Campus Pulse ✳</h2>
+
+                <p>What's happening around campus?</p>
+
+                <div class="pulse-grid">
+
+                    <div class="pulse-item">
+                        <h3>📚 Deadline Mode</h3>
+                        <p>78%</p>
+                    </div>
+
+                    <div class="pulse-item">
+                        <h3>☕ Need a Break</h3>
+                        <p>61%</p>
+                    </div>
+
+                    <div class="pulse-item">
+                        <h3>🎉 Fest Energy</h3>
+                        <p>46%</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="feed-section">
+
+                <h2>Campus Feed</h2>
+
+                <div id="postsContainer">
+
+                </div>
+
+            </section>
+
+
+        </main>
+
+        <aside class="right-rail">
+
+            <section class="trend-panel">
+
+                <h2>Campus Signals 🔥</h2>
+
+                <p>#MidSemSeason</p>
+
+                <p>#HostelDiaries</p>
+
+                <p>#SreejanPrep</p>
+
+                <p>#MessTalk</p>
+
+            </section>
+
+            <section class="notice-panel">
+
+                <h2>The Whispr Promise</h2>
+
+                <p>
+                    Anonymous doesn't mean unkind.
+                    Respect everyone and keep our campus community safe.
+                </p>
+
+            </section>
+
+
+            <div class="mini-campus">
+
+                <img
+                src="https://upload.wikimedia.org/wikipedia/en/8/8e/IIT_%28ISM%29_Dhanbad_Logo.svg"
+                alt="IIT ISM Dhanbad Logo">
+
+                <h3>Whispr / Dhanbad</h3>
+
+                <p>Built around campus life.</p>
+
+            </div>
+
+
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
